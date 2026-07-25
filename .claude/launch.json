@@ -1,0 +1,29 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "oecl-frontend",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 8097
+    },
+    {
+      "name": "superenergy-web",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--prefix", "C:/Users/user/Downloads/superenergy.sg-main/superenergy.sg-main"],
+      "port": 8080
+    },
+    {
+      "name": "orangeot-api",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "start", "--prefix", "C:/Users/user/Downloads/orangeot-main/orangeot-main/server"],
+      "port": 3010
+    },
+    {
+      "name": "orangeot-web",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--prefix", "C:/Users/user/Downloads/orangeot-main/orangeot-main"],
+      "port": 8080
+    }
+  ]
+}

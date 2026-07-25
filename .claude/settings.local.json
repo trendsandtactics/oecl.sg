@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(node -e ' *)",
+      "Bash(curl -s -o /dev/null -w \"web 8080: %{http_code}\\\\n\" http://localhost:8080 --max-time 5)",
+      "Bash(curl -s -o /dev/null -w \"api 3009: %{http_code}\\\\n\" http://localhost:3009/api/health --max-time 5)",
+      "Bash(node index.js)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"web 8080: %{http_code}\\\\n\" http://localhost:8080 --max-time 8)",
+      "Bash(curl -s http://localhost:3009/api/health --max-time 8)",
+      "Bash(node setup-db.js)",
+      "Bash(curl -s http://localhost:3009/api/content/hero)",
+      "Bash(node -e \"let s='';process.stdin.on\\('data',d=>s+=d\\).on\\('end',\\(\\)=>console.log\\('DB badge is now:', JSON.parse\\(s\\).badge\\)\\)\")",
+      "Bash(rm \"C:\\\\Users\\\\user\\\\Downloads\\\\superenergy.sg-main\\\\superenergy.sg-main\\\\server\\\\uploads\"/*logo1.png \"C:\\\\Users\\\\user\\\\Downloads\\\\superenergy.sg-main\\\\superenergy.sg-main\\\\server\\\\uploads\"/*ui-upload-test.png 2>/dev/null; ls \"C:\\\\Users\\\\user\\\\Downloads\\\\superenergy.sg-main\\\\superenergy.sg-main\\\\server\\\\uploads\" 2>/dev/null; echo \"\\(cleaned\\)\")",
+      "Bash(node -e \"console.log\\(require\\('crypto'\\).randomBytes\\(24\\).toString\\('hex'\\)\\)\")"
+    ]
+  }
+}
